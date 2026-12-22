@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="t d">
+<title id="t">107 commits over the latest 20 active days across five projects</title>
+<desc id="d">29 Mar 2026 / 18, 30 Mar 2026 / 17, 31 Mar 2026 / 6, 4 Apr 2026 / 10, 5 Apr 2026 / 25, 6 Apr 2026 / 1, 22 Apr 2026 / 3, 24 Apr 2026 / 2, 30 Apr 2026 / 5, 5 May 2026 / 2, 13 May 2026 / 1, 15 May 2026 / 5, 16 May 2026 / 3, 21 May 2026 / 2, 9 Dec 2026 / 1, 10 Dec 2026 / 1, 15 Dec 2026 / 1, 18 Dec 2026 / 1, 21 Dec 2026 / 1, 22 Dec 2026 / 2</desc>
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#89dfff"/><stop offset="1" stop-color="#2770ff"/></linearGradient><linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#040917"/><stop offset="1" stop-color="#0a1d42"/></linearGradient></defs>
+<rect width="1200" height="284" rx="18" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="46" y="58" fill="#f5faff" font-size="38" font-weight="bold">107 commits</text>
+<text x="1153" y="56" fill="#b7d9ff" font-size="28" text-anchor="end">Last 20 active days · 5 projects</text>
+<path d="M45 213 H1155" stroke="#385583" stroke-width="2"/>
+<g><title>29 Mar 2026 · 18</title><rect x="59.75" y="141" width="26" height="72" rx="2" fill="url(#g)"/><text x="72.75" y="129" text-anchor="middle" fill="#e7f3ff" font-size="24">18</text></g>
+<g><title>30 Mar 2026 · 17</title><rect x="115.25" y="145" width="26" height="68" rx="2" fill="url(#g)"/><text x="128.25" y="133" text-anchor="middle" fill="#e7f3ff" font-size="24">17</text></g>
+<g><title>31 Mar 2026 · 6</title><rect x="170.75" y="189" width="26" height="24" rx="2" fill="url(#g)"/><text x="183.75" y="177" text-anchor="middle" fill="#e7f3ff" font-size="24">6</text></g>
+<g><title>4 Apr 2026 · 10</title><rect x="226.25" y="173" width="26" height="40" rx="2" fill="url(#g)"/><text x="239.25" y="161" text-anchor="middle" fill="#e7f3ff" font-size="24">10</text></g>
+<g><title>5 Apr 2026 · 25</title><rect x="281.75" y="113" width="26" height="100" rx="2" fill="url(#g)"/><text x="294.75" y="101" text-anchor="middle" fill="#e7f3ff" font-size="24">25</text></g>
+<g><title>6 Apr 2026 · 1</title><rect x="337.25" y="209" width="26" height="4" rx="2" fill="url(#g)"/><text x="350.25" y="197" text-anchor="middle" fill="#e7f3ff" font-size="24">1</text></g>
+<g><title>22 Apr 2026 · 3</title><rect x="392.75" y="201" width="26" height="12" rx="2" fill="url(#g)"/><text x="405.75" y="189" text-anchor="middle" fill="#e7f3ff" font-size="24">3</text></g>
+<g><title>24 Apr 2026 · 2</title><rect x="448.25" y="205" width="26" height="8" rx="2" fill="url(#g)"/><text x="461.25" y="193" text-anchor="middle" fill="#e7f3ff" font-size="24">2</text></g>
+<g><title>30 Apr 2026 · 5</title><rect x="503.75" y="193" width="26" height="20" rx="2" fill="url(#g)"/><text x="516.75" y="181" text-anchor="middle" fill="#e7f3ff" font-size="24">5</text></g>
+<g><title>5 May 2026 · 2</title><rect x="559.25" y="205" width="26" height="8" rx="2" fill="url(#g)"/><text x="572.25" y="193" text-anchor="middle" fill="#e7f3ff" font-size="24">2</text></g>
+<g><title>13 May 2026 · 1</title><rect x="614.75" y="209" width="26" height="4" rx="2" fill="url(#g)"/><text x="627.75" y="197" text-anchor="middle" fill="#e7f3ff" font-size="24">1</text></g>
+<g><title>15 May 2026 · 5</title><rect x="670.25" y="193" width="26" height="20" rx="2" fill="url(#g)"/><text x="683.25" y="181" text-anchor="middle" fill="#e7f3ff" font-size="24">5</text></g>
+<g><title>16 May 2026 · 3</title><rect x="725.75" y="201" width="26" height="12" rx="2" fill="url(#g)"/><text x="738.75" y="189" text-anchor="middle" fill="#e7f3ff" font-size="24">3</text></g>
+<g><title>21 May 2026 · 2</title><rect x="781.25" y="205" width="26" height="8" rx="2" fill="url(#g)"/><text x="794.25" y="193" text-anchor="middle" fill="#e7f3ff" font-size="24">2</text></g>
+<g><title>9 Dec 2026 · 1</title><rect x="836.75" y="209" width="26" height="4" rx="2" fill="url(#g)"/><text x="849.75" y="197" text-anchor="middle" fill="#e7f3ff" font-size="24">1</text></g>
+<g><title>10 Dec 2026 · 1</title><rect x="892.25" y="209" width="26" height="4" rx="2" fill="url(#g)"/><text x="905.25" y="197" text-anchor="middle" fill="#e7f3ff" font-size="24">1</text></g>
+<g><title>15 Dec 2026 · 1</title><rect x="947.75" y="209" width="26" height="4" rx="2" fill="url(#g)"/><text x="960.75" y="197" text-anchor="middle" fill="#e7f3ff" font-size="24">1</text></g>
+<g><title>18 Dec 2026 · 1</title><rect x="1003.25" y="209" width="26" height="4" rx="2" fill="url(#g)"/><text x="1016.25" y="197" text-anchor="middle" fill="#e7f3ff" font-size="24">1</text></g>
+<g><title>21 Dec 2026 · 1</title><rect x="1058.75" y="209" width="26" height="4" rx="2" fill="url(#g)"/><text x="1071.75" y="197" text-anchor="middle" fill="#e7f3ff" font-size="24">1</text></g>
+<g><title>22 Dec 2026 · 2</title><rect x="1114.25" y="205" width="26" height="8" rx="2" fill="url(#g)"/><text x="1127.25" y="193" text-anchor="middle" fill="#e7f3ff" font-size="24">2</text></g>
+<text x="46" y="259" font-size="24" fill="#bcd7f5">29 Mar 2026 – 22 Dec 2026</text>
+<text x="1153" y="259" text-anchor="end" font-size="24" fill="#bcd7f5">One bar per active day · UTC</text>
+</g></svg>

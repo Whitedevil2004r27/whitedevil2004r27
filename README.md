@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Ravi kumar J 👋
 
-<!--
-**Whitedevil2004r27/whitedevil2004r27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer and Information Technology graduate from Sri Shakthi Institute of Engineering & Technology, building fast, responsive web apps.
 
-Here are some ideas to get you started:
+**Open to Front-End / React Developer fresher roles in Chennai.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+React.js · Next.js · TypeScript · Tailwind CSS · Three.js · Supabase
+
+## Featured Projects
+
+- **Skill-Hub** — full-stack skill platform (Next.js, React, Supabase) with live deployment
+- **3D-NeoFolio** — interactive 3D portfolio built with Next.js and Three.js
+- **Eventra** — event management web app (Next.js, TypeScript, Tailwind CSS) — live: https://eventra-app-two.vercel.app/
+
+## Links
+
+- Portfolio: https://ravikumar-portfolio-three.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/ravikumarj27
